@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+
+    <!-- Via vertical (Norte-Sul) -->
+    <edge id="NC" from="N" to="C" numLanes="2" speed="13.89"/>  <!-- 50 km/h -->
+    <edge id="CS" from="C" to="S" numLanes="2" speed="13.89"/>
+    <edge id="SC" from="S" to="C" numLanes="2" speed="13.89"/>
+    <edge id="CN" from="C" to="N" numLanes="2" speed="13.89"/>
+
+    <!-- Via horizontal (Leste-Oeste) -->
+    <edge id="LC" from="L" to="C" numLanes="2" speed="13.89"/>
+    <edge id="CO" from="C" to="O" numLanes="2" speed="13.89"/>
+    <edge id="OC" from="O" to="C" numLanes="2" speed="13.89"/>
+    <edge id="CL" from="C" to="L" numLanes="2" speed="13.89"/>
+
+</edges>

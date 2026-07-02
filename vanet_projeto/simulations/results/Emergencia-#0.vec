@@ -1,0 +1,480 @@
+version 3
+run Emergencia-0-20260630-15:39:38-992
+attr configname Emergencia
+attr datetime 20260630-15:39:38
+attr datetimef 20260630-153938
+attr experiment Emergencia
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network VANETCenario
+attr processid 992
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config image-path ../../veins/images
+config network VANETCenario
+config *.manager.launchConfig "xmldoc(\"sumo-launchd.launch.xml\")"
+config *.rsu[*].applType "\"RSUEmergency\""
+config *.node[*].applType "\"NormalApp\""
+config *.rsu[*].applType "\"RSUEmergency\""
+config cmdenv-express-mode true
+config cmdenv-autoflush true
+config cmdenv-status-frequency 1s
+config **.cmdenv-log-level info
+config image-path ../../images
+config network RSUExampleScenario
+config debug-on-errors true
+config print-undisposed true
+config sim-time-limit 200s
+config **.scalar-recording true
+config **.vector-recording true
+config *.playgroundSizeX 2500m
+config *.playgroundSizeY 2500m
+config *.playgroundSizeZ 50m
+config *.annotations.draw true
+config *.manager.updateInterval 1s
+config *.manager.host "\"localhost\""
+config *.manager.port 9999
+config *.manager.autoShutdown true
+config *.manager.launchConfig "xmldoc(\"sumo-launchd.launch.xml\")"
+config *.manager.trafficLightModuleType "\"org.car2x.veins.nodes.TrafficLight\""
+config *.tls[*].mobility.x 0
+config *.tls[*].mobility.y 0
+config *.tls[*].mobility.z 3
+config *.tls[*].applType "\"org.car2x.veins.modules.application.traci.TraCIDemoTrafficLightApp\""
+config *.tls[*].logicType "\"org.car2x.veins.modules.world.traci.trafficLight.logics.TraCITrafficLightSimpleLogic\""
+config *.rsu[0].mobility.x 2000
+config *.rsu[0].mobility.y 2000
+config *.rsu[0].mobility.z 3
+config *.rsu[*].applType "\"TraCIDemoRSU11p\""
+config *.rsu[*].appl.headerLength "80 bit"
+config *.rsu[*].appl.sendBeacons false
+config *.rsu[*].appl.dataOnSch false
+config *.rsu[*].appl.beaconInterval 1s
+config *.rsu[*].appl.beaconUserPriority 7
+config *.rsu[*].appl.dataUserPriority 5
+config *.rsu[*].nic.phy80211p.antennaOffsetZ "0 m"
+config *.connectionManager.sendDirect true
+config *.connectionManager.maxInterfDist 2600m
+config *.connectionManager.drawMaxIntfDist false
+config *.**.nic.mac1609_4.useServiceChannel false
+config *.**.nic.mac1609_4.txPower 20mW
+config *.**.nic.mac1609_4.bitrate 6Mbps
+config *.**.nic.phy80211p.minPowerLevel -110dBm
+config *.**.nic.phy80211p.useNoiseFloor true
+config *.**.nic.phy80211p.noiseFloor -98dBm
+config *.**.nic.phy80211p.decider "xmldoc(\"config.xml\")"
+config *.**.nic.phy80211p.analogueModels "xmldoc(\"config.xml\")"
+config *.**.nic.phy80211p.usePropagationDelay true
+config *.**.nic.phy80211p.antenna "xmldoc(\"antenna.xml\", \"/root/Antenna[@id='monopole']\")"
+config *.node[*].nic.phy80211p.antennaOffsetY "0 m"
+config *.node[*].nic.phy80211p.antennaOffsetZ "1.895 m"
+config *.node[*].applType "\"TraCIDemo11p\""
+config *.node[*].appl.headerLength "80 bit"
+config *.node[*].appl.sendBeacons false
+config *.node[*].appl.dataOnSch false
+config *.node[*].appl.beaconInterval 1s
+config *.node[*].veinsmobility.x 0
+config *.node[*].veinsmobility.y 0
+config *.node[*].veinsmobility.z 0
+config *.node[*].veinsmobility.setHostSpeed false
+config *.node[*0].veinsmobility.accidentCount 1
+config *.node[*0].veinsmobility.accidentStart 73s
+config *.node[*0].veinsmobility.accidentDuration 50s
+
+vector 0 VANETCenario.node[0].veinsmobility posx ETV
+vector 1 VANETCenario.node[0].veinsmobility posy ETV
+vector 2 VANETCenario.node[1].veinsmobility posx ETV
+vector 3 VANETCenario.node[1].veinsmobility posy ETV
+vector 4 VANETCenario.node[2].veinsmobility posx ETV
+vector 5 VANETCenario.node[2].veinsmobility posy ETV
+vector 6 VANETCenario.node[3].veinsmobility posx ETV
+vector 7 VANETCenario.node[3].veinsmobility posy ETV
+vector 8 VANETCenario.node[0].veinsmobility speed ETV
+vector 9 VANETCenario.node[1].veinsmobility speed ETV
+vector 10 VANETCenario.node[2].veinsmobility speed ETV
+vector 11 VANETCenario.node[3].veinsmobility speed ETV
+vector 12 VANETCenario.node[0].veinsmobility acceleration ETV
+vector 13 VANETCenario.node[0].veinsmobility co2emission ETV
+vector 14 VANETCenario.node[1].veinsmobility acceleration ETV
+vector 15 VANETCenario.node[1].veinsmobility co2emission ETV
+vector 16 VANETCenario.node[2].veinsmobility acceleration ETV
+vector 17 VANETCenario.node[2].veinsmobility co2emission ETV
+vector 18 VANETCenario.node[3].veinsmobility acceleration ETV
+vector 19 VANETCenario.node[3].veinsmobility co2emission ETV
+0	2	1	1018.8014494579
+0	144	2	1015.5904457405
+0	286	3	1010.6719701876
+0	428	4	1003.9313765764
+0	570	5	995.2728118496
+1	2	1	520.2
+1	144	2	520.2
+1	286	3	520.2
+1	428	4	520.2
+1	570	5	520.2
+2	2	1	520.2
+2	144	2	520.2
+2	286	3	520.2
+2	428	4	520.2
+2	570	5	520.2
+3	2	1	31.167750426398
+3	144	2	34.205949834552
+3	286	3	39.275598852803
+3	428	4	46.360212091943
+3	570	5	55.423776287996
+4	2	1	31.162336683087
+4	144	2	34.214622551357
+4	286	3	39.21875774758
+4	428	4	46.094824266586
+4	570	5	54.80833684387
+5	2	1	529.8
+5	144	2	529.8
+5	286	3	529.8
+5	428	4	529.8
+5	570	5	529.8
+6	2	1	529.8
+6	144	2	529.8
+6	286	3	529.8
+6	428	4	529.8
+6	570	5	529.8
+7	2	1	1018.8089970243
+7	144	2	1015.5701877854
+7	286	3	1010.4445115164
+7	428	4	1003.5534481836
+7	570	5	994.6909961863
+8	144	2	3.9251376416345
+8	286	3	5.7142646375901
+8	428	4	7.676156279945
+8	570	5	9.4384884762784
+9	144	2	3.9284573337197
+9	286	3	5.9028281091567
+9	428	4	8.0655404700124
+9	570	5	9.9693720432901
+10	144	2	3.887992514905
+10	286	3	5.8368831265624
+10	428	4	7.7638066374091
+10	570	5	9.5785842829849
+11	144	2	4.1442402827533
+11	286	3	5.8915676549313
+11	428	4	7.8039782132468
+11	570	5	9.7010756855787
+12	286	3	1.7891269959556
+12	428	4	1.9618916423549
+12	570	5	1.7623321963334
+13	286	3	3.8667671861164
+13	428	4	5.1514898427653
+13	570	5	5.6517217284421
+14	286	3	1.974370775437
+14	428	4	2.1627123608557
+14	570	5	1.9038315732777
+15	286	3	4.2224558921743
+15	428	4	5.7514217043097
+15	570	5	6.2566364396394
+16	286	3	1.9488906116574
+16	428	4	1.9269235108467
+16	570	5	1.8147776455758
+17	286	3	4.1514241793065
+17	428	4	5.1331802176586
+17	570	5	5.8425592214772
+18	286	3	1.747327372178
+18	428	4	1.9124105583155
+18	570	5	1.897097472332
+19	286	3	3.8940745542467
+19	428	4	5.1271524920943
+19	570	5	6.0976562181216
+vector 20 VANETCenario.node[4].veinsmobility posx ETV
+vector 21 VANETCenario.node[4].veinsmobility posy ETV
+0	712	6	984.77630550126
+1	712	6	520.2
+2	712	6	520.2
+3	712	6	66.395241235761
+4	712	6	65.513714467973
+5	712	6	529.8
+6	712	6	529.8
+7	712	6	983.84750060537
+8	712	6	11.361962632723
+9	712	6	11.801656946993
+10	712	6	11.569812023176
+11	712	6	11.6841834248
+12	712	6	1.9234741564444
+13	712	6	7.0605194384171
+14	712	6	1.8322849037033
+15	712	6	7.0425408200756
+16	712	6	1.9912277401914
+17	712	6	7.3633882147772
+18	712	6	1.9831077392213
+19	712	6	7.4052106900769
+20	712	6	529.8
+21	712	6	1007.5411885259
+vector 22 VANETCenario.node[4].veinsmobility speed ETV
+vector 23 VANETCenario.node[5].veinsmobility posx ETV
+vector 24 VANETCenario.node[5].veinsmobility posy ETV
+vector 25 VANETCenario.node[4].veinsmobility acceleration ETV
+vector 26 VANETCenario.node[4].veinsmobility co2emission ETV
+vector 27 VANETCenario.node[6].veinsmobility posx ETV
+vector 28 VANETCenario.node[6].veinsmobility posy ETV
+vector 29 VANETCenario.node[5].veinsmobility speed ETV
+vector 30 VANETCenario.node[7].veinsmobility posx ETV
+vector 31 VANETCenario.node[7].veinsmobility posy ETV
+vector 32 VANETCenario.node[5].veinsmobility acceleration ETV
+vector 33 VANETCenario.node[5].veinsmobility co2emission ETV
+vector 34 VANETCenario.node[6].veinsmobility speed ETV
+vector 35 VANETCenario.node[8].veinsmobility posx ETV
+vector 36 VANETCenario.node[8].veinsmobility posy ETV
+vector 37 VANETCenario.node[6].veinsmobility acceleration ETV
+vector 38 VANETCenario.node[6].veinsmobility co2emission ETV
+vector 39 VANETCenario.node[7].veinsmobility speed ETV
+vector 40 VANETCenario.node[7].veinsmobility acceleration ETV
+vector 41 VANETCenario.node[7].veinsmobility co2emission ETV
+vector 42 VANETCenario.node[8].veinsmobility speed ETV
+0	959	7	972.3974534379
+0	1205	8	958.62755945526
+0	1527	9	944.8147720295
+0	1938	10	930.9864809259
+0	2444	11	917.16794969171
+0	3061	12	903.3342524628
+1	959	7	520.2
+1	1205	8	520.2
+1	1527	9	520.2
+1	1938	10	520.2
+1	2444	11	520.2
+1	3061	12	520.2
+2	959	7	520.2
+2	1205	8	520.2
+2	1527	9	520.2
+2	1938	10	520.2
+2	2444	11	520.2
+2	3061	12	520.2
+3	959	7	79.266273418328
+3	1205	8	93.102933597447
+3	1527	9	106.94621837705
+3	1938	10	120.77369236356
+3	2444	11	134.60102211104
+3	3061	12	148.42297434026
+4	959	7	78.185506015609
+4	1205	8	92.006084398726
+4	1527	9	105.82090849445
+4	1938	10	119.64656528074
+4	2444	11	133.47474629093
+4	3061	12	147.29513560226
+5	959	7	529.8
+5	1205	8	529.8
+5	1527	9	529.8
+5	1938	10	529.8
+5	2444	11	529.8
+5	3061	12	529.8
+6	959	7	529.8
+6	1205	8	529.8
+6	1527	9	529.8
+6	1938	10	529.8
+6	2444	11	529.8
+6	3061	12	529.8
+7	959	7	974.63831718057
+7	1205	8	969.92913375577
+7	1527	9	969.26204204337
+7	1938	10	969.26204204337
+7	2444	11	969.26204204337
+7	3061	12	969.26204204337
+8	959	7	13.225922600571
+8	1205	8	13.872878715841
+8	1527	9	13.820660204256
+8	1938	10	13.868949792932
+8	2444	11	13.769114615631
+8	3061	12	13.802418950037
+9	959	7	13.738181504576
+9	1205	8	13.844987444587
+9	1527	9	13.841393769654
+9	1938	10	13.886859879391
+9	2444	11	13.785030886563
+9	3061	12	13.855661047404
+10	959	7	13.659330730312
+10	1205	8	13.847235921519
+10	1527	9	13.761978041851
+10	1938	10	13.886597960298
+10	2444	11	13.835486390465
+10	3061	12	13.813529847036
+11	959	7	7.1841834248
+11	1205	8	2.6841834248
+11	1527	9	0
+11	1938	10	0
+11	2444	11	0
+11	3061	12	0
+12	959	7	1.8639599678479
+12	1205	8	0.64695611526986
+12	1527	9	-0.052218511584215
+12	1938	10	0.048289588675834
+12	2444	11	-0.099835177301429
+12	3061	12	0.033304334406276
+13	959	7	7.9030154459286
+13	1205	8	4.1888823885581
+13	1527	9	1.8466507041765
+13	1938	10	2.1868776607829
+13	2444	11	1.684085294935
+13	3061	12	2.129517698251
+14	959	7	1.936524557583
+14	1205	8	0.10680594001023
+14	1527	9	-0.0035936749330716
+14	1938	10	0.045466109737754
+14	2444	11	-0.1018289928278
+14	3061	12	0.07063016084023
+15	959	7	8.4239026990681
+15	1205	8	2.3794158163749
+15	1527	9	2.01069072504
+15	1938	10	2.1794566059203
+15	2444	11	1.6786835456305
+15	3061	12	2.2599742188712
+16	959	7	2.0895187071362
+16	1205	8	0.18790519120643
+16	1527	9	-0.085257879667916
+16	1938	10	0.12461991844699
+16	2444	11	-0.05111156983301
+16	3061	12	-0.021956543428823
+17	959	7	8.8828395828367
+17	1205	8	2.6503447354059
+17	1527	9	1.7318855599913
+17	1938	10	2.4443287887445
+17	2444	11	1.8516559525196
+17	3061	12	1.9467631393183
+18	959	7	-4.5
+18	1205	8	-4.5
+18	1527	9	-2.6841834248
+18	1938	10	0
+18	2444	11	0
+18	3061	12	0
+19	959	7	0.973
+19	1205	8	0.973
+19	1527	9	0.973
+19	1938	10	0.973
+19	2444	11	0.973
+19	3061	12	0.973
+20	959	7	526.6
+20	1205	8	526.6
+20	1527	9	526.6
+20	1938	10	526.6
+20	2444	11	526.6
+20	3061	12	526.6
+21	959	7	995.85666043698
+21	1205	8	982.81477697066
+21	1527	9	968.94785138182
+21	1938	10	955.07752252387
+21	2444	11	941.20472922626
+21	3061	12	927.33150987819
+22	959	7	11.335352044231
+22	1205	8	13.871912773311
+22	1527	9	13.862669486245
+22	1938	10	13.876456680441
+22	2444	11	13.871158210511
+22	3061	12	13.863225141056
+23	1205	8	1018.8387498168
+23	1527	9	1015.7857414819
+23	1938	10	1010.8559435972
+23	2444	11	1003.7930490551
+23	3061	12	994.8532022722
+24	1205	8	523.4
+24	1527	9	523.4
+24	1938	10	523.4
+24	2444	11	523.4
+24	3061	12	523.4
+25	1205	8	2.5365607290796
+25	1527	9	-0.0092432870657646
+25	1938	10	0.013787194195903
+25	2444	11	-0.0052984699304215
+25	3061	12	-0.0079330694547384
+26	1205	8	10.505829389763
+26	1527	9	1.993955202503
+26	1938	10	2.0723437332666
+26	2444	11	2.0079854841311
+26	3061	12	1.9983878497955
+27	1527	9	523.4
+27	1938	10	523.4
+27	2444	11	523.4
+27	3061	12	523.4
+28	1527	9	31.149888478832
+28	1938	10	34.289475918952
+28	2444	11	39.435376110551
+28	3061	12	46.669602632812
+29	1527	9	3.7892383118386
+29	1938	10	5.8639939734752
+29	2444	11	7.8882137754948
+29	3061	12	9.7450594236438
+30	1938	10	31.163329299923
+30	2444	11	34.263248583827
+30	3061	12	39.246724282831
+31	1938	10	526.6
+31	2444	11	526.6
+31	3061	12	526.6
+32	1938	10	2.0747556616366
+32	2444	11	2.0242198020196
+32	3061	12	1.856845648149
+33	1938	10	4.3435979938817
+33	2444	11	5.3840325964301
+33	3061	12	6.026505957347
+34	1938	10	3.9840510474849
+34	2444	11	6.1275767651298
+34	3061	12	8.1390678800508
+35	2444	11	529.8
+35	3061	12	529.8
+36	2444	11	1018.8291725283
+36	3061	12	1018.4400894479
+37	2444	11	2.143525717645
+37	3061	12	2.0114911149209
+38	2444	11	4.5922912501576
+38	3061	12	5.4980070759717
+39	2444	11	3.9544707769432
+39	3061	12	5.9661772936067
+40	3061	12	2.0117065166635
+41	3061	12	4.3099563385805
+42	3061	12	0
+vector 43 VANETCenario.node[8].veinsmobility acceleration ETV
+vector 44 VANETCenario.node[8].veinsmobility co2emission ETV
+0	3678	13	889.52289297155
+1	3678	13	520.2
+2	3678	13	520.2
+3	3678	13	162.23554126676
+4	3678	13	161.12354043181
+5	3678	13	529.8
+6	3678	13	529.8
+7	3678	13	969.26204204337
+8	3678	13	13.764957404507
+9	3678	13	13.783440605188
+10	3678	13	13.877464112542
+11	3678	13	0
+12	3678	13	-0.037461545530242
+13	3678	13	1.8906818754559
+14	3678	13	-0.072220442215913
+15	3678	13	1.776916072549
+16	3678	13	0.063934265505521
+17	3678	13	2.2401647620187
+18	3678	13	0
+19	3678	13	0.973
+20	3678	13	526.6
+21	3678	13	913.46046923028
+22	3678	13	13.882668883961
+23	3678	13	984.16819668439
+24	3678	13	520.2
+25	3678	13	0.019443742905278
+26	3678	13	2.0919209561463
+27	3678	13	523.4
+28	3678	13	55.970045531901
+29	3678	13	11.481217858814
+30	3678	13	46.170545661355
+31	3678	13	526.6
+32	3678	13	1.7361584351701
+33	3678	13	6.6075678008544
+34	3678	13	10.196200125178
+35	3678	13	529.8
+36	3678	13	1018.4400894479
+37	3678	13	2.0571322451276
+38	3678	13	6.7547470037432
+39	3678	13	7.8434521699018
+40	3678	13	1.8772748762951
+41	3678	13	5.0815035348559
+42	3678	13	0
+43	3678	13	0
+44	3678	13	0.973
+

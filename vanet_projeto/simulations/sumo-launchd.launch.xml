@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+    <copy file="mapa.net.xml"/>
+    <copy file="veiculos.rou.xml"/>
+    <copy file="simulacao.sumocfg" type="config"/>
+    <launch exec="sumo-gui" args="--configuration-file simulacao.sumocfg"/>
+</launch>
